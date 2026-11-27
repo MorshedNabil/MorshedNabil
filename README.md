@@ -47,7 +47,7 @@ My research interests include:
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=MorshedNabil&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak" />
